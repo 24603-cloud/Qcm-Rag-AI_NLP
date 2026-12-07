@@ -1,0 +1,12 @@
+pymupdf
+rank_bm25
+chromadb
+sentence-transformers
+groq
+gradio
+rapidocr_onnxruntime
+numpy
+pandas
+matplotlib
+Pillow
+torch
